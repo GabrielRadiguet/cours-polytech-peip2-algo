@@ -1,6 +1,19 @@
-\title{Crible d'Erathostene}
-\author{thibautbenjamin}
-\date{2025-11-02T09:58:15Z}
+\title{Crible d'Ératosthène}
+\taxon{Exercice}
+\author{gabrielradiguet}
+\date{2026-11-30T11:20:52Z}
 \import{basemacros}
 
-\p{\mark{TODO}}
+\p{Le [crible d'Ératosthène](https://fr.wikipedia.org/wiki/Crible_d%27%C3%89ratosth%C3%A8ne) est un algorithme permettant de trouver les nombres premiers inférieurs à un entier #{N}.
+Cet algorithme repose sur un principe d'élimination d'éléments dans une liste de candidats, c'est-à-dire que nous allons considérer tous les entiers de #{2} à #{n} puis faire une séquence d'opérations permettant de ne garder que les nombres premiers.
+Pour cela, nous allons, pour chaque élément de la liste, supprimer ses multiples, laissant ainsi que les nombres premiers.
+Le tableau sera un tableau de booléens, où l'élément à la position #{i} sera 1 s'il est candidat et 0 sinon.
+
+\ol{
+\li{Écrire une fonction \code{multiple} qui prend en argument un entier #{n} et un tableau de taille #{n} et un entier #{k}, et qui modifie en 0 tous les multiples de #{k} (#{k} exclus)}
+\li{Écrire une fonction \code{Erathostene} qui prend en argument un entier #{n} et un tableau de taille #{n}, et qui affiche les nombres premiers plus petits que #{n}.}
+\li{Donner une estimation de la complexité de chacune de ces fonctions.}
+\li{Peut-on améliorer cette complexité ? Pour quels #{k} avons-nous besoin d'exécuter \code{multiple} ?}
+\li{Écrire une fonction \code{ErathosteneOpti} qui prend en argument un entier #{n} et un tableau de taille #{n}, et qui affiche les nombres premiers plus petits que #{n} et qui est de complexité #{\O(n \sqrt(n))}.}
+\li{\strong{Bonus} : Montrez que la complexité de la fonction \code{ErathosteneOpti} est en réalité #{\O(n \log(\log(n)))} grâce à l'inégalité suivante #{\sum_{p \le n \atop p \text{ premier}}\frac{1}{p} \ge \ln \ln n}.}
+}}
